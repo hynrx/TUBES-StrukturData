@@ -55,7 +55,7 @@ Program ini dilengkapi dengan fitur CRUD Lengkap:
 
 ## 🛠️ Cara Menjalankan Program
 
-Pastikan Anda telah menginstal compiler C++ (seperti MinGW/G++).
+Pastikan sudah install compiler C++.
 
 1.  **Clone/Download** repositori ini.
 2.  Buka terminal atau CMD di direktori folder.
